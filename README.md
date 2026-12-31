@@ -4,6 +4,8 @@
 
 A router has to reply with a single letter. The endpoint it selects must support JSON. What happens when the prompt says “JSON required”?
 
+For Qwen3.5 9B, the one-letter parser rejected all 96 replies. Adding `Endpoint:` brought that to zero. The choices inside the rejected replies had been right 45 times. After the fix, 42 were right. [See the recount](https://decisions.josenuevo.dev/methods/).
+
 Try the decision first, then compare it with recorded answers to the same synthetic request. All five experiments run in your browser. The app has no inference backend, user account, tracking script or API key. It uses static Astro pages and plain JavaScript.
 
 | Experiment | Try it |

@@ -100,7 +100,9 @@ def run(page, origin, width):
     page.locator(".dl-header .dl-links a").first.click()
     page.wait_for_selector("tbody tr")
     inspect(page, "methods", width)
-    assert page.locator("tbody tr").count() == 6
+    assert page.locator("table:not(.inside) tbody tr").count() == 6
+    inside = page.locator(".inside tbody td").all_inner_texts()
+    assert inside == ["0", "45", "42", "45", "86", "90"], inside
     assert not errors, errors
     print(width, "all stations OK")
 

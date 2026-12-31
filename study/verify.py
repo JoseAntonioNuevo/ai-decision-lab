@@ -237,6 +237,60 @@ def external():
     )
 
 
+def choice_inside(raw):
+    """Read a bare letter, or the only value of a one-key JSON object. Anything else is None."""
+    text = raw.strip()
+    try:
+        parsed = json.loads(text)
+    except ValueError:
+        parsed = text
+    if isinstance(parsed, dict):
+        parsed = next(iter(parsed.values())) if len(parsed) == 1 else None
+    choice = str(parsed).strip().upper()
+    return choice if choice in ("A", "B", "X") else None
+
+
+def rejected():
+    """Recount the original one-letter replies by what they chose, then compare the short prefix."""
+    jobs = load(PLUS / "confirm/jobs.json")
+    later = load(PLUS / "portability/jobs.json")
+    gold = {j["case"]: j["gold"] for j in jobs}
+    assert Counter(gold.values()) == {"A": 32, "B": 32, "X": 32}
+    # route: strict before, choice inside before, after the prefix, lost, gained, unreadable
+    published = {"q9": (0, 45, 42, 5, 2, 0), "g31": (45, 86, 90, 0, 4, 2)}
+    for route, expected in published.items():
+        before = {
+            jobs[r["index"]]["case"]: r["raw"]
+            for r in lines(PLUS / "confirm/attempts.jsonl")[:-1]
+            if r["route"] == route
+            and r["repeat"] == 0
+            and (jobs[r["index"]]["phrase"], jobs[r["index"]]["mode"]) == (0, "letter")
+        }
+        after = {
+            later[r["index"]]["case"]: r["raw"].strip().upper()
+            for r in lines(PLUS / "portability/attempts.jsonl")[:-1]
+            if r["route"] == route
+            and r["repeat"] == 0
+            and (later[r["index"]]["domain"], later[r["index"]]["variant"])
+            == ("json", 2)
+        }
+        assert before.keys() == after.keys() == gold.keys() and len(gold) == 96
+        strict = {c for c in gold if before[c].strip().upper() == gold[c]}
+        inside = {c for c in gold if choice_inside(before[c]) == gold[c]}
+        fixed = {c for c in gold if after[c] == gold[c]}
+        unreadable = sum(choice_inside(raw) is None for raw in before.values())
+        found = (
+            len(strict),
+            len(inside),
+            len(fixed),
+            len(inside - fixed),
+            len(fixed - inside),
+            unreadable,
+        )
+        assert found == expected, (route, found)
+    print("Verified the choices inside rejected replies: 45 to 42 and 86 to 90 of 96.")
+
+
 if __name__ == "__main__":
     if not __debug__:
         sys.exit("Run without -O so assertions are enabled.")
@@ -244,3 +298,4 @@ if __name__ == "__main__":
     routing()
     confirm()
     external()
+    rejected()

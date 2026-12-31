@@ -8,6 +8,10 @@ const rows = [
   ['GLM 5.3 Flash', 'fx', 27, 26, 69],
   ['GLM 5.4', 'fx', 1, 4, 90],
 ];
+const inside = [
+  ['Qwen3.5 9B', 0, 45, 42],
+  ['Gemini 3.1 Flash Lite', 45, 86, 90],
+];
 ---
 <Site title="Methods and controls · AI Decision Lab" description="What the five experiments measure, how to check the original outputs and what the results cannot tell you.">
   <article>
@@ -29,6 +33,19 @@ const rows = [
       </div>
       <p>The last four configurations are later checks with different clients and settings. The effect did not carry over to a separate CSV requirement on the two original routes. One letter can itself be valid CSV. The wording and syntax change together. These counts do not establish an internal cause or a universal prompt fix.</p>
       <a href="/#prompt">Try a change of wording →</a>
+    </section>
+    <section>
+      <h2>Did fixing the format fix the decision?</h2>
+      <p>A strict parser cannot tell a wrong choice from a right one in the wrong wrapper. We went back to the original one-letter replies and read the choice inside each one. All 96 from Qwen were JSON objects with a single choice.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Correct decisions before and after the short prefix">
+        <table class="inside">
+          <caption>Correct decisions out of 96. Always answering X would score 32.</caption>
+          <thead><tr>{['Route','Original, strict parser','Original, choice inside','With “Endpoint:”'].map(v=><th scope="col">{v}</th>)}</tr></thead>
+          <tbody>{inside.map(([name,...r])=><tr><th scope="row">{name}</th>{r.map(v=><td>{v}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+      <p>The prefix removed every rejection. Qwen’s decisions did not improve: five went from right to wrong and two from wrong to right. Gemini gained four. Two of Gemini’s original replies were not valid JSON and count as wrong.</p>
+      <p>This recount came after the study. No other total on this site uses it.</p>
     </section>
     <section>
       <h2>03–04 · Order, labels and model comparisons</h2>
@@ -61,5 +78,6 @@ const rows = [
   table {width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
   th,td {padding:10px 8px;border-bottom:1px solid var(--dl-rule);text-align:right}
   th:first-child,caption {text-align:left} caption {white-space:normal;color:var(--dl-soft);padding-bottom:10px}
+  .inside th {white-space:normal}
   .scroll {overflow-x:auto;margin:22px 0}
 </style>
