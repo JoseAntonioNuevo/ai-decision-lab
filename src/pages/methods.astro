@@ -1,0 +1,65 @@
+---
+import Site from '../layouts/Site.astro';
+const rows = [
+  ['Gemini 3.1 Flash Lite', 'OpenRouter', 46, 0, 91],
+  ['Qwen3.5 9B', 'OpenRouter', 96, 0, 47],
+  ['Gemma 4 31B', 'OpenRouter', 1, 1, 95],
+  ['Amazon Ergo 1.0', 'fx', 0, 0, 96],
+  ['GLM 5.3 Flash', 'fx', 27, 26, 69],
+  ['GLM 5.4', 'fx', 1, 4, 90],
+];
+---
+<Site title="Methods and controls · AI Decision Lab" description="What the five experiments measure, how to check the original outputs and what the results cannot tell you.">
+  <article>
+    <p class="label">Data and methods</p>
+    <h1>What counts as a good decision?</h1>
+    <p class="intro">A reply can fail the parser but contain the right choice. It can also pass the parser and send work to an ineligible endpoint. Every experiment keeps those outcomes separate.</p>
+    <p>These are replays of model responses to synthetic inputs. The lab runs locally in your browser. We send no traffic to the endpoints described here. No user choices are collected.</p>
+    <section>
+      <h2>01–02 · The two contracts</h2>
+      <p>Pick the cheapest eligible endpoint. Check region, context length, JSON support and the latency ceiling first. Return X for a tie or no eligible candidate. The one-letter parser trims whitespace and accepts A, B or X in either case.</p>
+      <p>The original 24-case experiment mixed wording and scenario changes. We designed a follow-up with 96 new cases. We kept each pair of candidates and its labels fixed across three phrasings and three response formats. Of the 96, 64 have a unique answer, 16 have no eligible endpoint and 16 have an eligible price tie.</p>
+      <p>We chose Gemini 3.1 Flash Lite and Qwen3.5 9B because of failures in the earlier panel. Each used a fixed provider and temperature zero. In the first wording, <code>JSON required.</code> described a capability. Of 142 rejected letter replies, 140 were JSON objects. One identical retry recovered none of those 142. In a separate control, adding the short prefix <code>Endpoint:</code> led to zero rejections on both routes.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Model results">
+        <table>
+          <caption>Same 96 requests per route. The explicit wording is “The endpoint must support JSON.”</caption>
+          <thead><tr>{['Route','Client','Original rejects','Explicit rejects','Explicit correct'].map(v=><th scope="col">{v}</th>)}</tr></thead>
+          <tbody>{rows.map(([name,...r])=><tr><th scope="row">{name}</th>{r.map(v=><td>{v}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+      <p>The last four configurations are later checks with different clients and settings. The effect did not carry over to a separate CSV requirement on the two original routes. One letter can itself be valid CSV. The wording and syntax change together. These counts do not establish an internal cause or a universal prompt fix.</p>
+      <a href="/#prompt">Try a change of wording →</a>
+    </section>
+    <section>
+      <h2>03–04 · Order, labels and model comparisons</h2>
+      <p>Two tasks have an executable answer key. Match a synthetic player record, or choose the JavaScript expression that yields a requested output. Here X means both or neither qualify. Each task contains 48 cases. Two wordings, two orders and two label assignments produce 768 presentations per local model. We compare the identity of the selected candidate, even when its letter changes.</p>
+      <p>On the second code wording, three local configurations tied at 64/192. One chose A, one chose the second line, and one returned X in every presentation. Each letter was correct exactly 64 times. This illustrates how a balanced score can conceal a shortcut.</p>
+      <p>Local inference used 8-bit MLX checkpoints with their own chat templates and the highest first-token score among A, B and X. This can force a choice the model would not emit unprompted. Nine hosted routes used a subset of 24 cases with 192 presentations per route. We accept only a normally completed single letter. Token limits and reasoning settings vary. Compare conditions within each protocol.</p>
+      <a href="/#arena">Explore the model panels →</a>
+    </section>
+    <section>
+      <h2>05 · The cost of acting</h2>
+      <p>The simulator uses the earlier routing panel. Twenty-four cases each appear four ways, so 96 presentations share 24 underlying scenarios. The letter and JSON conditions also differed in instructions and sometimes provider. The observed counts support a scenario calculation, not a causal claim about schemas.</p>
+      <p><strong>Scenario cost = wrong automatic selections × error cost + cases sent to review × review cost.</strong> Costs are hypothetical. Every non-selection, including a correct X, goes to review. The calculation excludes inference charges, engineering work, latency and errors during human review. Deterministic rules are shown as a reference because the synthetic inputs already specify every constraint.</p>
+      <a href="/#ship">Change the cost assumptions →</a>
+    </section>
+    <section>
+      <h2>Reproduce the counts</h2>
+      <p>Run <code>python3 study/build.py --check</code> from the repository root to verify the captures and regenerate all three data bundles in a temporary directory. No model access is required.</p>
+      <a href="https://github.com/JoseAntonioNuevo/ai-decision-lab/tree/main/study">Browse the study files ↗</a>
+    </section>
+  </article>
+</Site>
+<style>
+  article {max-width:820px;margin:50px auto;line-height:1.6;font-size:17px}
+  .label {color:var(--dl-teal);font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+  h1,h2 {line-height:1.12;letter-spacing:-.04em;text-wrap:balance;margin:12px 0}
+  h1 {font-size:clamp(34px,5vw,55px)} h2 {font-size:clamp(24px,3vw,34px)}
+  .intro {font-size:1.2em;line-height:1.45}
+  p {max-width:73ch} section {border-top:1px solid var(--dl-rule);margin-top:32px;padding-top:24px}
+  a {font-weight:600} code {font-size:.92em;overflow-wrap:anywhere}
+  table {width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
+  th,td {padding:10px 8px;border-bottom:1px solid var(--dl-rule);text-align:right}
+  th:first-child,caption {text-align:left} caption {white-space:normal;color:var(--dl-soft);padding-bottom:10px}
+  .scroll {overflow-x:auto;margin:22px 0}
+</style>

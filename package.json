@@ -1,0 +1,17 @@
+{
+  "name": "ai-decision-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verify": "python3 -B study/build.py --check && node --test tests/*.mjs",
+    "data": "python3 -B study/build.py",
+    "offline": "npm run build && python3 scripts/offline.py"
+  },
+  "dependencies": {
+    "astro": "7.5.6"
+  }
+}

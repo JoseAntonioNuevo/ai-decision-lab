@@ -1,0 +1,134 @@
+/* Would You Ship It? Every rule is scoped to .sh-app, which ship() adds to its root. */
+.sh-app {
+  --sh-ink: #142e2c; --sh-soft: #48605c; --sh-teal: #06685f; --sh-wash: #e4f0ed;
+  --sh-line: #ccd8d4; --sh-edge: #768c87; --sh-wrong: #b23a20; --sh-review: #a9bbb6;
+  container: sh / inline-size;
+  box-sizing: border-box; width: 100%; max-width: 1200px; margin: 0 auto; padding: 0;
+  color: var(--sh-ink); background: #f6f7f4; color-scheme: light;
+  font: 400 15px/1.45 system-ui, sans-serif; text-align: left;
+}
+.sh-app *, .sh-app *::before { box-sizing: border-box; }
+.sh-app :is(h1, h2, p, ul, ol, fieldset) { margin: 0; padding: 0; }
+.sh-app :is(ul, ol) { list-style: none; }
+.sh-app :is(h1, h2) { color: inherit; font-family: inherit; text-wrap: balance; }
+.sh-app h1 { font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -.025em; }
+.sh-app h2 { font-size: 18px; line-height: 1.3; font-weight: 700; letter-spacing: -.01em; }
+.sh-app p { max-width: 75ch; text-wrap: pretty; }
+.sh-app :is(input, select, button) { font: inherit; color: inherit; letter-spacing: inherit; }
+.sh-app :is(button, select, label, .sh-range) { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.sh-app :focus-visible { outline: 3px solid var(--sh-teal); outline-offset: 2px; }
+
+.sh-app .sh-head { display: grid; gap: 4px; margin-bottom: 16px; }
+.sh-app .sh-head p { max-width: none; color: var(--sh-soft); font-size: 16px; }
+.sh-app .sh-panel { background: #fff; border: 1px solid var(--sh-line); border-radius: 10px; padding: 16px; min-width: 0; }
+.sh-app .sh-panel > h2 { margin-bottom: 8px; }
+.sh-app .sh-panel > p + p { margin-top: 8px; }
+.sh-app .sh-main, .sh-app .sh-output, .sh-app .sh-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-content: start; }
+.sh-app > .sh-pair, .sh-app > .sh-panel { margin-top: 16px; }
+.sh-app .sh-hint { color: var(--sh-soft); font-size: 13px; line-height: 1.35; }
+.sh-app .sh-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Controls */
+.sh-app .sh-controls { display: grid; gap: 12px; align-content: start; }
+.sh-app .sh-group { border: 0; min-width: 0; }
+.sh-app :is(.sh-controls label, .sh-controls legend) { padding: 0; font-weight: 600; font-size: 14px; line-height: 1.3; }
+.sh-app .sh-model { display: grid; gap: 4px; }
+.sh-app .sh-input {
+  width: 100%; min-width: 0; height: 40px; margin: 0; padding: 0 10px; font-size: 16px;
+  background-color: #fff; border: 1px solid var(--sh-edge); border-radius: 7px;
+}
+.sh-app .sh-input[aria-invalid] { border-color: var(--sh-wrong); box-shadow: inset 0 0 0 1px var(--sh-wrong); }
+.sh-app .sh-field { display: grid; grid-template-columns: minmax(0, 1fr) 104px; gap: 4px 12px; align-items: center; }
+.sh-app .sh-field .sh-input { text-align: right; font-variant-numeric: tabular-nums; }
+.sh-app .sh-error { grid-column: 1 / -1; color: #97301a; font-size: 13px; font-weight: 600; }
+.sh-app .sh-error:empty { display: none; }
+.sh-app .sh-range { grid-column: 1 / -1; width: 100%; height: 24px; margin: 0; accent-color: var(--sh-teal); cursor: pointer; }
+.sh-app .sh-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 4px; }
+.sh-app .sh-choice { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 10px; border: 1px solid var(--sh-line); border-radius: 7px; cursor: pointer; }
+.sh-app .sh-controls .sh-choice { padding: 4px 10px; font-weight: 500; }
+.sh-app .sh-choice input { flex: none; width: 16px; height: 16px; margin: 0; accent-color: var(--sh-teal); }
+.sh-app .sh-choice:has(:checked) { border-color: var(--sh-teal); background: var(--sh-wash); }
+.sh-app .sh-presets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.sh-app .sh-preset {
+  min-height: 34px; margin: 0; padding: 4px 10px; border: 1px solid var(--sh-edge); border-radius: 7px;
+  background: #fff; font-size: 14px; line-height: 1.2; cursor: pointer; user-select: none; -webkit-user-select: none;
+}
+.sh-app .sh-preset:active { background: var(--sh-wash); }
+.sh-app .sh-preset[aria-pressed="true"] { color: #fff; background: var(--sh-teal); border-color: var(--sh-teal); }
+@media (hover: hover) and (pointer: fine) {
+  .sh-app :is(.sh-input, .sh-choice, .sh-preset):hover { border-color: var(--sh-ink); }
+}
+@media (pointer: coarse) {
+  .sh-app :is(.sh-input, .sh-choice, .sh-preset) { min-height: 44px; }
+  .sh-app .sh-range { height: 44px; }
+}
+
+/* Verdict */
+.sh-app .sh-verdict { padding: 14px 16px; border-radius: 10px; color: #fff; background: var(--sh-ink); overflow-wrap: anywhere; }
+.sh-app .sh-verdict[data-result="ship"] { background: var(--sh-teal); }
+.sh-app .sh-verdict h2 { font-size: 24px; line-height: 1.2; letter-spacing: -.02em; }
+.sh-app .sh-verdict p { margin-top: 4px; max-width: 85ch; }
+
+/* Tables: stacked rows first, columns once the container is wide enough */
+.sh-app .sh-table { display: block; width: 100%; margin: 0; border: 0; border-collapse: collapse; font-size: 14px; line-height: 1.35; }
+.sh-app .sh-table tbody { display: block; }
+.sh-app .sh-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.sh-app .sh-table tr { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 12px 0; border: 0; border-top: 1px solid var(--sh-line); background: none; }
+.sh-app .sh-table :is(thead tr, tbody tr:first-child) { border-top: 0; }
+.sh-app .sh-table :is(th, td) { padding: 0; border: 0; background: none; color: inherit; font-weight: 400; text-align: left; vertical-align: middle; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.sh-app .sh-table td { display: flex; justify-content: space-between; gap: 16px; }
+.sh-app .sh-table td > div { min-width: 0; text-align: right; }
+.sh-app .sh-cell-label { flex: none; max-width: 50%; color: var(--sh-soft); }
+.sh-app .sh-table-results td:nth-child(2) { display: block; }
+.sh-app .sh-table-results td:nth-child(2) > .sh-cell-label { display: none; }
+.sh-app .sh-results { padding: 4px 16px; }
+.sh-app .sh-name { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-weight: 650; font-size: 15px; }
+.sh-app .sh-note { display: block; color: var(--sh-soft); font-size: 13px; }
+.sh-app .sh-badge { padding: 1px 7px; border: 1px solid var(--sh-edge); border-radius: 5px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.sh-app .sh-row-best .sh-badge, .sh-app .sh-here .sh-badge { color: #fff; background: var(--sh-teal); border-color: var(--sh-teal); }
+.sh-app .sh-table strong { font-size: 16px; font-weight: 700; white-space: nowrap; }
+.sh-app .sh-table-reasons { margin-top: 8px; }
+
+.sh-app .sh-bar { display: flex; gap: 2px; height: 12px; border-radius: 3px; overflow: hidden; }
+.sh-app .sh-bar span { flex: 0 1 0; min-width: 2px; }
+.sh-app .sh-right { background: var(--sh-teal); }
+.sh-app .sh-wrong { background: var(--sh-wrong); }
+.sh-app .sh-review { background: var(--sh-review); }
+.sh-app .sh-counts { display: flex; flex-wrap: wrap; gap: 0 10px; margin-top: 4px; font-size: 13px; }
+.sh-app .sh-counts li { display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+.sh-app .sh-counts i { width: 8px; height: 8px; border-radius: 2px; }
+
+/* Lower panels */
+.sh-app .sh-flips { margin: 8px 0; }
+.sh-app .sh-flips li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px 12px; align-items: center; padding: 8px 10px; border-top: 1px solid var(--sh-line); }
+.sh-app .sh-flips li > * { justify-self: start; }
+.sh-app .sh-flips .sh-here { background: var(--sh-wash); border-radius: 6px; }
+.sh-app .sh-limits { display: grid; gap: 10px 32px; }
+.sh-app .sh-limits li { max-width: 75ch; }
+
+@container sh (min-width: 520px) {
+  .sh-app .sh-flips li { grid-template-columns: 130px minmax(0, 1fr) auto; }
+}
+@container sh (min-width: 760px) {
+  .sh-app .sh-table { display: table; }
+  .sh-app .sh-table thead { position: static; display: table-header-group; clip-path: none; }
+  .sh-app .sh-table tbody { display: table-row-group; }
+  .sh-app .sh-table tr { display: table-row; }
+  .sh-app .sh-table :is(th, td), .sh-app .sh-table-results td:nth-child(2) { display: table-cell; padding: 7px 14px 7px 0; }
+  .sh-app .sh-table tbody tr:not(:first-child) > * { border-top: 1px solid var(--sh-line); }
+  .sh-app .sh-table thead th { color: var(--sh-soft); font-size: 13px; vertical-align: bottom; border-bottom: 1px solid var(--sh-line); }
+  .sh-app .sh-table .sh-cell-label { display: none; }
+  .sh-app .sh-table td > div { text-align: inherit; }
+  .sh-app .sh-table-results { table-layout: fixed; }
+  .sh-app .sh-table-results th:nth-child(1) { width: 32%; }
+  .sh-app .sh-table-results th:nth-child(3) { width: 80px; }
+  .sh-app .sh-table-results th:nth-child(4) { width: 124px; }
+  .sh-app .sh-table-results th:nth-child(5) { width: 110px; }
+  .sh-app .sh-table-results :is(th, td):nth-child(n + 3) { text-align: right; }
+  .sh-app .sh-table-results :is(th, td):last-child { padding-right: 0; }
+  .sh-app .sh-table-reasons th:nth-child(2) { width: 36%; }
+  .sh-app .sh-pair, .sh-app .sh-limits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container sh (min-width: 1040px) {
+  .sh-app .sh-main { grid-template-columns: 340px minmax(0, 1fr); }
+}

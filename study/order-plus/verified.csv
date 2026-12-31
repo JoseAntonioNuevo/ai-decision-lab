@@ -1,0 +1,20 @@
+panel,model,correct,valid,truncated,cost_including_controls,providers
+hosted,neon,186,186,6,0.573573,Google
+hosted,g31,151,192,0,0.005451,Google
+hosted,g38,192,192,0,0.105357,Google
+hosted,q14,88,152,34,0.002983872,DeepInfra
+hosted,q32,115,182,4,0.001682688,DeepInfra
+hosted,q9,119,192,0,0.000975518,PrimeIntellect
+hosted,q30,82,175,17,0.00252408,SiliconFlow
+hosted,gemma,159,185,5,0.001475828,PrimeIntellect
+hosted,glm,161,175,14,0.00232687,Fireworks
+routing,g31,67,76,0,0.00442075,Google
+routing,g38,96,96,0,0.09120375,Google
+routing,gemma,90,95,0,0.000992049,PrimeIntellect
+routing,glm,95,96,0,0.00082276,Fireworks
+routing,q9,16,48,0,0.000779582,PrimeIntellect
+json-mode,g31,79,96,0,0.00737125,Google
+json-mode,g38,96,96,0,0,Google AI Studio
+json-mode,gemma,89,96,0,0.001489685,PrimeIntellect
+json-mode,glm,96,96,0,0.00095625,Fireworks
+json-mode,q9,40,96,0,0.000872628,PrimeIntellect

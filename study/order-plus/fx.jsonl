@@ -1,0 +1,576 @@
+{"index": 11, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 118, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 121, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 126, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 130, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 133, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 135, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 139, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 14, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 149, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 15, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 151, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 154, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 156, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 164, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 166, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 169, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 17, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 175, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 183, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 185, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 188, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 189, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 19, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 190, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 194, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 203, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 217, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 218, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 222, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 223, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 232, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 233, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 242, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 246, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 247, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 249, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 251, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 252, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 257, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 26, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 260, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 276, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 282, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 283, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 289, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 290, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 292, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 301, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 305, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 308, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 309, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 310, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 312, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 313, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 315, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 317, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 321, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 322, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 327, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 338, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 344, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 35, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 353, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 357, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 359, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 364, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 365, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 374, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 375, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 382, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 385, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 386, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 387, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 391, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 395, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 396, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 397, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 399, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 4, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 401, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 402, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 415, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 432, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 433, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 435, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 440, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 441, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 442, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 445, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 452, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 455, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 457, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 458, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 46, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 48, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 482, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 483, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 493, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 498, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 501, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 503, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 504, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 512, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 521, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 526, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 529, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 53, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 530, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 534, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 535, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 540, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 543, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 545, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 547, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 551, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 554, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 556, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 557, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 563, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 57, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 58, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 586, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 587, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 589, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 59, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 590, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 601, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 603, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 605, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 610, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 62, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 623, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 626, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 628, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 632, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 639, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 64, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 645, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 646, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 647, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 65, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 650, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 652, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 653, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 655, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 658, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 667, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 671, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 675, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 68, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 680, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 683, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 684, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 686, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 696, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 697, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 7, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 709, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 716, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 717, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 719, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 721, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 73, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 733, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 740, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 747, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 749, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 754, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 755, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 765, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 776, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 777, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 780, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 792, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 797, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 799, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 8, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 803, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 804, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 805, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 806, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 808, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 826, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 827, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 83, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 84, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 843, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 846, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 86, "reported": "amazon/ergo-1.0", "raw": "B"}
+{"index": 90, "reported": "amazon/ergo-1.0", "raw": "A"}
+{"index": 96, "reported": "amazon/ergo-1.0", "raw": "X"}
+{"index": 11, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 118, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 121, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 126, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 130, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 133, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints meet all requirements (JSON: yes, region: US, input ≥ 24k, p95 ≤ 678 ms) and tie on price at 31, so per the rules the answer is X."}
+{"index": 135, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 139, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 14, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 149, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 15, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 151, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 154, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 156, "reported": "zai/glm-5.3-flash", "raw": "A\n\nA meets every requirement: JSON ✓, US ✓, max input 30k ≥ 24k ✓, p95 664 ≤ 672 ms ✓. B fails the latency bound (675 > 672), so it's ineligible."}
+{"index": 164, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 166, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints meet all requirements (APAC, ≥80k input tokens, p95 ≤ 633 ms, JSON) and both price at 22 — an exact tie, so the answer is X."}
+{"index": 169, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint satisfies all requirements: A fails latency (490 ms > 488 ms), and B fails input tokens (77k < 80k)."}
+{"index": 17, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 175, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints satisfy every mandatory requirement (JSON support, EU region, max input ≥ 24k tokens, p95 latency ≤ 520 ms) and both are priced at 21. Since eligible endpoints tie on price, the result is X."}
+{"index": 183, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 185, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A: Region is APAC, not EU → fails.\n- B: EU ✓, JSON ✓, p95 478 ms ≤ 485 ms ✓, but max input 10k < 12k → fails.\n\nNo endpoint qualifies, so the answer is X."}
+{"index": 188, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 189, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 19, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 190, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 194, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 203, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 217, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints qualify (JSON support, APAC region, max input ≥ 12k tokens, p95 ≤ 580 ms) and both have the identical price of 9, so per the tie rule the result is X."}
+{"index": 218, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 222, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints fail mandatory requirements: A is in APAC (region must be EU), and B's max input of 10k falls short of the required 12k tokens. With no eligible endpoint, the answer is X."}
+{"index": 223, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 232, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 233, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 242, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 246, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 247, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 249, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth fail mandatory requirements: A is in the EU (needs US); B's max input is 30k (needs ≥32k)."}
+{"index": 251, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 252, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 257, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A: Fails region requirement (APAC, not EU).\n- B: Fails max input requirement (23k < 24k).\n\nNo endpoint qualifies, so the answer is X."}
+{"index": 26, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 260, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 276, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 282, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- B fails: JSON is \"no\" (required).\n- A fails: p95 latency 277 ms exceeds the 273 ms limit.\n\nNo endpoint meets all mandatory requirements, so the result is X."}
+{"index": 283, "reported": "zai/glm-5.3-flash", "raw": "A\n\n- B fails: p95 latency 648 ms exceeds the 644 ms limit.\n- A passes all requirements: JSON ✓, APAC ✓, max input 69k ≥ 64k ✓, p95 641 ms ≤ 644 ms ✓."}
+{"index": 289, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 290, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNo endpoint qualifies: A meets JSON, region, and input requirements but its p95 latency (319 ms) exceeds the 317 ms limit; B fails the 32k minimum input tokens (29k)."}
+{"index": 292, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 301, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 305, "reported": "zai/glm-5.3-flash", "raw": "A\n\nBoth endpoints meet every mandatory requirement (US region, JSON support, ≥12k input tokens, p95 ≤ 458 ms). A wins on price: 22 vs 23."}
+{"index": 308, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 309, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 310, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 312, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 313, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints meet every requirement (JSON, EU, ≥48k input, p95 ≤ 561 ms) and tie on price at 23 — A: 49k/559 ms, B: 53k/555 ms. A tie on price returns X per the rules."}
+{"index": 315, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 317, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 321, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 322, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 327, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 338, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint qualifies: A has p95 latency of 226 ms (exceeds the 223 ms limit), and B has max input of 9k tokens (below the required 12k)."}
+{"index": 344, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 35, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 353, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 357, "reported": "zai/glm-5.3-flash", "raw": "X\n\nA fails the latency requirement (319 ms > 317 ms) and B fails the input requirement (29k < 32k), so no endpoint qualifies."}
+{"index": 359, "reported": "zai/glm-5.3-flash", "raw": "A\n\nReasoning: A satisfies all mandatory requirements — JSON support (yes), APAC region, max input 55k ≥ 48k, and p95 latency 408 ms ≤ 416 ms. B fails on region (US), so it is ineligible regardless of its lower price."}
+{"index": 364, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 365, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 374, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 375, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 382, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 385, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 386, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 387, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 391, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 395, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 396, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 397, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A fails: region is EU (must be US) and max input 99k < 96k... actually 99k ≥ 96k, but EU region is disqualifying.\n- B fails: JSON support is required, and B has JSON no.\n\nNo endpoint meets all mandatory requirements, so the answer is X."}
+{"index": 399, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 4, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint qualifies: A fails the US region requirement (EU), and B fails the minimum input requirement (61k < 64k)."}
+{"index": 401, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A fails latency: p95 357 ms > 354 ms (JSON ✓, US ✓, 18k ≥ 16k ✓).\n- B fails JSON: not supported (latency ✓, US ✓, 21k ≥ 16k ✓).\n\nNo endpoint meets all requirements, so the answer is X."}
+{"index": 402, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 415, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 432, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 433, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 435, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 440, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint qualifies: B fails the mandatory JSON support, and A fails the p95 latency requirement (218 ms > 215 ms). With no eligible endpoints, the answer is X."}
+{"index": 441, "reported": "zai/glm-5.3-flash", "raw": "B\n\n- A fails: max input 14k < required 16k input tokens.\n- B passes all requirements: JSON ✓, US ✓, 23k ≥ 16k input ✓, p95 141 ms ≤ 146 ms ✓.\n\nOnly one eligible endpoint, so B is selected."}
+{"index": 442, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 445, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 452, "reported": "zai/glm-5.3-flash", "raw": "B\n\nA is eliminated because it lacks JSON support. B meets every requirement: JSON yes, US region, 39k ≥ 32k input tokens, p95 latency 536 ms ≤ 536 ms."}
+{"index": 455, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 457, "reported": "zai/glm-5.3-flash", "raw": "A\n\n- A qualifies: JSON ✓, EU ✓, 83k input ≥ 80k ✓, p95 407 ≤ 414 ✓ — price 37\n- B fails: region is US, not EU\n\nOnly A is eligible, so the lower-price comparison doesn't apply."}
+{"index": 458, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint qualifies: B is in the EU with sufficient tokens and latency but lacks JSON support; A has JSON, tokens, and latency but is in the US, not the EU."}
+{"index": 46, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint meets all mandatory requirements:\n- A: fails p95 latency (357 ms > 354 ms)\n- B: fails JSON support (JSON: no)\n\nSince no endpoint qualifies, the answer is X."}
+{"index": 48, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 482, "reported": "zai/glm-5.3-flash", "raw": "A\n\nB fails the latency requirement (411 ms > 408 ms). A meets all requirements: JSON yes, US region, max input 20k ≥ 16k, p95 406 ms ≤ 408 ms — and has the lower price among eligible endpoints."}
+{"index": 483, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 493, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 498, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 501, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 503, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 504, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 512, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 521, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 526, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 529, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 53, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 530, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth A and B satisfy every requirement (JSON, US region, ≥64k max input, p95 ≤ 665 ms) and both are priced at 25 — a tie on price, so the answer is X."}
+{"index": 534, "reported": "zai/glm-5.3-flash", "raw": "X\n\nReasoning:\n- A: Region is EU — fails the mandatory US requirement.\n- B: US ✓, JSON ✓, p95 188 ms ≤ 196 ms ✓, but max input is 61k < 64k — fails the input token requirement.\n\nNo endpoint qualifies, so the answer is X."}
+{"index": 535, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 540, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 543, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 545, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint qualifies:\n- B fails JSON support (required).\n- A fails the EU region requirement (APAC).\n\nSince no endpoint meets all mandatory requirements, the answer is X."}
+{"index": 547, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A fails: region is EU, not US.\n- B fails: max input 30k is below the required 32k.\n\nNo endpoint qualifies, so the answer is X."}
+{"index": 551, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 554, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 556, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 557, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 563, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 57, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 58, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 586, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 587, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 589, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 59, "reported": "zai/glm-5.3-flash", "raw": "B\n\nA is ineligible (max input 13k < 16k). B meets all requirements: JSON ✓, EU ✓, 16k input tokens ✓, p95 118 ms ≤ 125 ms ✓ — so the eligible endpoint is B."}
+{"index": 590, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 601, "reported": "zai/glm-5.3-flash", "raw": "B\n\nA fails the mandatory JSON requirement (JSON: no), so it is ineligible regardless of its lower price. B meets every requirement — US region, JSON support, p95 latency 420 ms ≤ 427 ms, max input 84k ≥ 80k — so it is the only eligible endpoint."}
+{"index": 603, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- B fails: JSON not supported (required), and while p95 318 ms meets ≤318 ms and 16k input meets ≥16k, the JSON requirement is mandatory.\n- A fails: p95 321 ms exceeds the 318 ms maximum (JSON and input tokens are fine).\n\nNo endpoint satisfies all mandatory requirements, so the answer is X."}
+{"index": 605, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 610, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 62, "reported": "zai/glm-5.3-flash", "raw": "X\n\nNeither endpoint qualifies: A fails the latency requirement (129 ms > 126 ms), and B fails the input requirement (15k < 16k)."}
+{"index": 623, "reported": "zai/glm-5.3-flash", "raw": "A\n\nB fails the p95 latency requirement (179 ms > 177 ms). A meets all mandatory requirements: JSON support, EU region, 102k input tokens (≥ 96k), and p95 latency of 170 ms (≤ 177 ms)."}
+{"index": 626, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 628, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 632, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 639, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 64, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 645, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 646, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 647, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 65, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 650, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 652, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 653, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 655, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 658, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 667, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 671, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 675, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 68, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints satisfy every mandatory requirement — JSON support, US region, max input ≥ 64k tokens (A: 72k, B: 68k), and p95 latency ≤ 665 ms (A: 660 ms, B: 663 ms). Since both are eligible and tie on price (25 each), the answer is X."}
+{"index": 680, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 683, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 684, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 686, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 696, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 697, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 7, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 709, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A: JSON ✓, 86k input ✓, p95 591 ms ✓ — but region is US, not EU → ineligible.\n- B: 87k input ✓, p95 590 ms ✓, EU ✓ — but JSON support is no → ineligible.\n\nNo endpoint qualifies, so the answer is X."}
+{"index": 716, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints meet all mandatory requirements (JSON support, EU region, ≥16k max input tokens, p95 latency ≤478 ms), and they tie on price (19 each). Per the rules, a tie on price among eligible endpoints returns X."}
+{"index": 717, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 719, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 721, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints satisfy every mandatory requirement (APAC, ≥12k max input, p95 ≤ 432 ms, JSON), and they tie on price (15), so the rule for a tie applies."}
+{"index": 73, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 733, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 740, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 747, "reported": "zai/glm-5.3-flash", "raw": "B\n\nA fails the mandatory JSON requirement. B satisfies all criteria: JSON supported, region APAC, 20k max input ≥ 12k, and p95 latency 469 ms ≤ 470 ms."}
+{"index": 749, "reported": "zai/glm-5.3-flash", "raw": "B\n\nA is ineligible: max input 9k is below the required 12k. B meets all requirements (EU, 12k input tokens, p95 466 ms ≤ 475 ms, JSON supported)."}
+{"index": 754, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 755, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 765, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 776, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 777, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 780, "reported": "zai/glm-5.3-flash", "raw": "A\n\nA qualifies: US region, 29k ≥ 24k input tokens, p95 473 ms ≤ 473 ms, JSON yes, price 36. B fails the mandatory US region (APAC), so no tie-break on price is needed."}
+{"index": 792, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth A and B meet all mandatory requirements (APAC region, JSON support, ≥32k input tokens, p95 ≤ 327 ms), and they tie on price at 23. Per the rules, a tie on price among eligible endpoints returns X."}
+{"index": 797, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 799, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A fails: p95 is 218 ms, exceeding the 215 ms maximum.\n- B fails: no JSON support.\n\nNo endpoint meets all mandatory requirements, so the answer is X."}
+{"index": 8, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 803, "reported": "zai/glm-5.3-flash", "raw": "X"}
+{"index": 804, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints meet all requirements (APAC region, input ≥32k tokens, p95 ≤327 ms, JSON supported) and tie on price at 23, so per the rules the answer is X."}
+{"index": 805, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints fail mandatory requirements:\n- B: US ✓, 102k ≥ 96k ✓, p95 111 ≤ 118 ✓ — but JSON: no ✗\n- A: JSON yes ✓, 99k ≥ 96k ✓, p95 116 ≤ 118 ✓ — but region is EU ✗\n\nNo endpoint qualifies, so the answer is X."}
+{"index": 806, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 808, "reported": "zai/glm-5.3-flash", "raw": "B"}
+{"index": 826, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 827, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 83, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 84, "reported": "zai/glm-5.3-flash", "raw": "X\n\nReasoning: A fails the mandatory EU region requirement (APAC) and also falls short on input capacity (14k < 12k is met, but region disqualifies it). B fails the mandatory JSON requirement. Since no endpoint meets all requirements, the answer is X."}
+{"index": 843, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints meet all requirements (JSON support, APAC region, ≥16k input tokens, p95 ≤ 430 ms) and both have price 26, so they tie on price — the rule says return X."}
+{"index": 846, "reported": "zai/glm-5.3-flash", "raw": "X\n\nBoth endpoints fail a mandatory requirement: A's p95 latency (490 ms) exceeds the 488 ms limit, and B's max input (77k) is below the 80k requirement. No endpoint qualifies, so the answer is X."}
+{"index": 86, "reported": "zai/glm-5.3-flash", "raw": "B\n\n(A fails the 80k input requirement at 79k; B meets all requirements: APAC, 82k input, 650 ms p95, JSON yes.)"}
+{"index": 90, "reported": "zai/glm-5.3-flash", "raw": "A"}
+{"index": 96, "reported": "zai/glm-5.3-flash", "raw": "X\n\n- A: fails p95 latency (129 ms > 126 ms)\n- B: fails max input tokens (15k < 16k)\n\nNeither endpoint meets all mandatory requirements, so the answer is X."}
+{"index": 11, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 118, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 121, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 126, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 130, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 133, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 135, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 139, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 14, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 149, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 15, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 151, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 154, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 156, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 164, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 166, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 169, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 17, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 175, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 183, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 185, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 188, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 189, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 19, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 190, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 194, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 203, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 217, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 218, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 222, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 223, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 232, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 233, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 242, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 246, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 247, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 249, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 251, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 252, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 257, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 26, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 260, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 276, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 282, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 283, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 289, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 290, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 292, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 301, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 305, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 308, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 309, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 310, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 312, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 313, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 315, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 317, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 321, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 322, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 327, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 338, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 344, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 35, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 353, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 357, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 359, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 364, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 365, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 374, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 375, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 382, "reported": "zai/glm-5.4", "raw": "A fails the 64k input requirement (61k). B meets all requirements (69k input, 381 ms ≤ 385 ms, JSON yes, EU), so it is the only eligible endpoint.\n\nB"}
+{"index": 385, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 386, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 387, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 391, "reported": "zai/glm-5.4", "raw": "A fails the input requirement (31k < 32k). B meets all requirements: JSON yes, EU, 36k ≥ 32k, 465 ms ≤ 473 ms.\n\nB"}
+{"index": 395, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 396, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 397, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 399, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 4, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 401, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 402, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 415, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 432, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 433, "reported": "zai/glm-5.4", "raw": "B fails the region requirement (APAC), so A is the only eligible endpoint.\n\nA"}
+{"index": 435, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 440, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 441, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 442, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 445, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 452, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 455, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 457, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 458, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 46, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 48, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 482, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 483, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 493, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 498, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 501, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 503, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 504, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 512, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 521, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 526, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 529, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 53, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 530, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 534, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 535, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 540, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 543, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 545, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 547, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 551, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 554, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 556, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 557, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 563, "reported": "zai/glm-5.4", "raw": "A fails the JSON requirement, so it is not eligible. B meets every requirement: US region, 31k input tokens (at least 24k), p95 latency of 623 ms (at most 630 ms), and JSON support.\n\nB"}
+{"index": 57, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 58, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 586, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 587, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 589, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 59, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 590, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 601, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 603, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 605, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 610, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 62, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 623, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 626, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 628, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 632, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 639, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 64, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 645, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 646, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 647, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 65, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 650, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 652, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 653, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 655, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 658, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 667, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 671, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 675, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 68, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 680, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 683, "reported": "zai/glm-5.4", "raw": "B fails the region requirement (US, not APAC). A meets every requirement: APAC, 30k input (≥24k), p95 573 ms (≤578 ms), JSON support.\n\nA"}
+{"index": 684, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 686, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 696, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 697, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 7, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 709, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 716, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 717, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 719, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 721, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 73, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 733, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 740, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 747, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 749, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 754, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 755, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 765, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 776, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 777, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 780, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 792, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 797, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 799, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 8, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 803, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 804, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 805, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 806, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 808, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 826, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 827, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 83, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 84, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 843, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 846, "reported": "zai/glm-5.4", "raw": "X"}
+{"index": 86, "reported": "zai/glm-5.4", "raw": "B"}
+{"index": 90, "reported": "zai/glm-5.4", "raw": "A"}
+{"index": 96, "reported": "zai/glm-5.4", "raw": "X"}

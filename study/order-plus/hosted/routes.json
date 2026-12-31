@@ -1,0 +1,11 @@
+{
+"neon":["google/gemini-4-neon","minimal",256,3.2,15.2],
+"g31":["google/gemini-3.1-flash-lite","none",96,0.38,1.9],
+"g38":["google/gemini-3.8-flash","minimal",256,0.95,4.2],
+"q14":["qwen/qwen3-14b","none",96,0.28,0.85],
+"q32":["qwen/qwen3-32b","none",96,0.28,0.85],
+"q9":["qwen/qwen3.5-9b","none",96,0.28,0.85],
+"q30":["qwen/qwen3-30b-a3b-instruct-2507",null,96,0.28,0.85],
+"gemma":["google/gemma-4-31b-it","none",96,0.25,0.75],
+"glm":["z-ai/glm-5.3-flash","minimal",256,0.25,0.75]
+}

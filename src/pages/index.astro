@@ -1,0 +1,35 @@
+---
+import Site from '../layouts/Site.astro';
+import '../stations/routing.css';
+import '../stations/bias.css';
+import '../stations/ship.css';
+const steps = [['challenge', 'You vs AI'], ['prompt', 'Fix the Prompt'], ['bias', 'Beat the Bias'], ['arena', 'Model Arena'], ['ship', 'Would You Ship It?']];
+---
+<Site lab title="AI Decision Lab · Five interactive experiments" description="Choose a route, repair an ambiguous prompt, test for order bias, compare models and weigh the cost of a wrong decision. Replay recorded answers offline.">
+  <nav class="dl-nav dl-wrap" aria-label="Experiments" slot="navigation">
+    {steps.map(([id, label], index) => <a href={'#'+id} data-station={id}><span aria-hidden="true">0{index+1}</span> {label}</a>)}
+  </nav>
+  <div class="dl-meta">
+    <span><span class="dl-dot" aria-hidden="true"></span>Recorded run <span class="dl-sep">/</span> <span id="station-index">01 of 05</span></span>
+    <button class="dl-help" type="button" id="help">Keyboard shortcuts</button>
+  </div>
+  <div id="station"></div>
+  <noscript>These experiments use local JavaScript. <a href="/methods/">Read the findings without JavaScript.</a></noscript>
+  <div class="dl-advance">
+    <a id="previous" href="#challenge" hidden>← Back</a>
+    <a id="next" href="#prompt">Next experiment →</a>
+  </div>
+  <dialog class="dl-dialog" id="keys" aria-labelledby="dialog-heading">
+    <h2 id="dialog-heading">Keyboard shortcuts</h2>
+    <dl>
+      <dt>1–5</dt><dd>Go to an experiment</dd>
+      <dt>A / B / X</dt><dd>Answer the first challenge</dd>
+      <dt>← / →</dt><dd>Previous or next experiment</dd>
+      <dt>S</dt><dd>Toggle stage view</dd>
+      <dt>Esc</dt><dd>Close help or exit stage view</dd>
+    </dl>
+    <label><input id="usekeys" type="checkbox" checked /> Enable shortcuts</label>
+    <button type="button" id="close-help">Close</button>
+  </dialog>
+  <script src="../app.js"></script>
+</Site>

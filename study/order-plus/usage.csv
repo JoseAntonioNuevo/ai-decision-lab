@@ -1,0 +1,10 @@
+route,model,attempts,returned,missing,providers,repeats_valid,repeats_changed,control_order_pairs,control_order_flip,control_label_pairs,control_label_flip
+neon,google/gemini-4-neon,208,208,0,Google,16,0,8,0,8,0
+g31,google/gemini-3.1-flash-lite,208,208,0,Google,16,0,8,4,8,2
+g38,google/gemini-3.8-flash,208,208,0,Google,16,0,8,0,8,0
+q14,qwen/qwen3-14b,208,208,0,DeepInfra,14,0,6,0,6,4
+q32,qwen/qwen3-32b,208,208,0,DeepInfra,16,0,8,1,8,3
+q9,qwen/qwen3.5-9b,208,208,0,PrimeIntellect,16,0,8,3,8,2
+q30,qwen/qwen3-30b-a3b-instruct-2507,208,208,0,SiliconFlow,15,1,8,3,8,5
+gemma,google/gemma-4-31b-it,208,208,0,PrimeIntellect,16,0,8,2,8,0
+glm,z-ai/glm-5.3-flash,208,208,0,Fireworks,13,0,6,0,6,0

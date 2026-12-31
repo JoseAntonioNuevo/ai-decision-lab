@@ -1,0 +1,6 @@
+{
+"q06":["mlx-community/Qwen3-0.6B-8bit","11de96878523501bcaa86104e3c186de07ff9068"],
+"s36":["HuggingFaceTB/SmolLM2-360M-Instruct-Q8-mlx","f490e92c20a48dcfdbb730c1681fc101bfeb5ef9"],
+"q17":["mlx-community/Qwen3-1.7B-8bit","8c24f6782a91421513803ce527a27dcc560ab904"],
+"s17":["HuggingFaceTB/SmolLM2-1.7B-Instruct-Q8-mlx","2bb0b4cebf6f2e93b23779a44f8b93e185609046"]
+}

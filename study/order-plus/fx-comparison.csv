@@ -1,0 +1,7 @@
+model,domain,wording,n,correct,invalid,json_among_invalid,ineligible,tie,overpriced,false_X,median_seconds
+amazon/ergo-1.0,json,0,96,96,0,0,0,0,0,0,0.962
+amazon/ergo-1.0,json,1,96,96,0,0,0,0,0,0,0.956
+zai/glm-5.3-flash,json,0,96,69,27,0,0,0,0,0,1.2
+zai/glm-5.3-flash,json,1,96,69,26,0,0,1,0,0,1.19
+zai/glm-5.4,json,0,96,88,1,0,1,0,2,4,0.831
+zai/glm-5.4,json,1,96,90,4,0,1,0,0,1,0.814

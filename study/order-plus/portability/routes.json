@@ -1,0 +1,1 @@
+{"g31": ["google/gemini-3.1-flash-lite", "google-vertex/global", "Google", 0.38, 1.9], "q9": ["qwen/qwen3.5-9b", "primeintellect/bf16", "PrimeIntellect", 0.28, 0.85], "gemma": ["google/gemma-4-31b-it", "primeintellect/fp8", "PrimeIntellect", 0.25, 0.75]}

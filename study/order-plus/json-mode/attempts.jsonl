@@ -1,0 +1,601 @@
+{"route":"gemma","index":0,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":1,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":1,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":0,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":3,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":2,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":3,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":0,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"glm","index":2,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":1,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":2,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":1,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":4,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":5,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":5,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":0,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"q9","index":4,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":6,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":7,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":6,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":3,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g31","index":2,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":3,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":9,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":8,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":4,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":7,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":8,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":1,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"gemma","index":9,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":4,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":5,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":6,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":10,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":11,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":10,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":7,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":5,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"gemma","index":11,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":13,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":12,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":13,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":8,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":15,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":14,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":6,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":7,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"q9","index":16,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":17,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":14,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":10,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"q9","index":19,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":18,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":8,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":15,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":9,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"q9","index":21,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":20,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":16,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":22,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":23,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":11,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":17,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":25,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":24,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":10,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":18,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":11,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"q9","index":26,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":27,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":29,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":28,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":19,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":13,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":9,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":12,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":12,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":31,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":30,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":13,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":12,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":20,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":33,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":32,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":21,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":34,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":15,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":35,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":22,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":23,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":36,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":15,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":37,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":24,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":25,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":14,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":38,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":16,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":39,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":2,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"q9","index":40,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":14,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":27,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":16,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":26,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":42,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":41,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":17,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g38","index":3,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"gemma","index":28,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":43,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":29,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":18,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":17,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":44,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":45,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":19,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":30,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":19,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":20,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":47,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":20,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":46,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":48,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":49,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":50,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":22,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":18,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":51,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":52,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":21,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"q9","index":53,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":4,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"q9","index":54,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":5,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"q9","index":55,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":23,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"q9","index":56,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":23,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":57,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":24,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"glm","index":21,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"q9","index":58,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":22,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":59,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":60,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":25,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"q9","index":61,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":26,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":62,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":25,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":63,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":64,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":26,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":27,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g31","index":28,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"q9","index":66,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":65,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":24,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"q9","index":68,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":67,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":28,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":30,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":31,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":7,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"gemma","index":32,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":29,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"q9","index":69,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":70,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":27,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"gemma","index":33,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":72,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":34,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":73,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":30,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g31","index":31,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":71,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":35,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":32,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":29,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"q9","index":74,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":75,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":33,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":32,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":76,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":0,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"q9","index":77,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":31,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":78,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":79,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":34,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":37,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":80,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":81,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":35,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":33,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":38,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":82,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":8,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"q9","index":83,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":35,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":84,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":36,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":39,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":85,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":40,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":86,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":37,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g38","index":6,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"q9","index":87,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":34,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":37,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"gemma","index":41,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":88,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":89,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":38,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":42,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":90,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":39,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"glm","index":39,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":43,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":38,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":92,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":91,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":40,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":44,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":93,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":36,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"q9","index":94,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":95,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":41,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":45,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":40,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":41,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":97,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":9,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"q9","index":96,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":42,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":98,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":99,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":42,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"q9","index":100,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":101,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":43,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":44,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":103,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":46,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":11,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"q9","index":102,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":47,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":45,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"glm","index":43,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"q9","index":104,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":44,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":48,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":46,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":105,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":106,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":107,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":47,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":108,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":49,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":109,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":47,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"q9","index":110,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":48,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"q9","index":111,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":50,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":112,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":113,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":45,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":51,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":48,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":46,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g38","index":10,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"q9","index":115,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":36,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":50,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":49,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"q9","index":116,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":53,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"q9","index":114,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":52,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":54,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":55,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":50,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"q9","index":118,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":56,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":57,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":13,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g31","index":52,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"q9","index":119,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":51,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"glm","index":51,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":58,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":49,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":59,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":60,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":54,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":61,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":53,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"glm","index":52,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":62,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":63,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":54,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g38","index":14,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"q9","index":117,"served":"qwen/qwen3.5-9b","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":64,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":53,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g31","index":55,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":66,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":56,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"glm","index":56,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"gemma","index":65,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":57,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":67,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":58,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":69,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":70,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":68,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":59,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":60,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":71,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":72,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":58,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":57,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":73,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":74,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":62,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g38","index":16,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"gemma","index":75,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":61,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":76,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":63,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":78,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":59,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":64,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":77,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":65,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":66,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":79,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":81,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":55,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g31","index":67,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":82,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":68,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g38","index":17,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"gemma","index":83,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":60,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":69,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":84,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":70,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"glm","index":61,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":85,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":71,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":86,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":80,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":72,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":63,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":87,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":88,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":73,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":90,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":89,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":74,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":91,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":92,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":62,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":94,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":75,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":93,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":18,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":64,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":96,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":76,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":97,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":95,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":66,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g31","index":77,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g38","index":12,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":15,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":65,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"gemma","index":98,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":99,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":78,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g31","index":79,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":100,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":102,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":19,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g31","index":80,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":81,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":103,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":104,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":101,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":82,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"gemma","index":106,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":69,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g31","index":83,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g38","index":20,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"gemma","index":107,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":21,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"gemma","index":108,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":84,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":105,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":67,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":85,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":109,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":110,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":111,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":22,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"glm","index":68,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"gemma","index":112,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":87,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":86,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":114,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":115,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":70,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g31","index":88,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":89,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":116,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"gemma","index":117,"served":"google/gemma-4-31b-it","finish":"stop","answer":"A","provider":"PrimeIntellect","http":200}
+{"route":"g38","index":24,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"glm","index":71,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"gemma","index":118,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":90,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":91,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":93,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"gemma","index":119,"served":"google/gemma-4-31b-it","finish":"stop","answer":"B","provider":"PrimeIntellect","http":200}
+{"route":"g31","index":92,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g31","index":94,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g31","index":95,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g38","index":26,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"glm","index":74,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":96,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g31","index":97,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"gemma","index":113,"served":"google/gemma-4-31b-it","finish":"stop","answer":"X","provider":"PrimeIntellect","http":200}
+{"route":"glm","index":72,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g31","index":98,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":99,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":100,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":101,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g38","index":27,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"glm","index":73,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":102,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":103,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"glm","index":77,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g31","index":104,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":105,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":76,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":75,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g31","index":106,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":107,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"glm","index":79,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g31","index":108,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g38","index":28,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":23,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g31","index":109,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"glm","index":80,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g31","index":110,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":111,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"glm","index":78,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":112,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":113,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"glm","index":83,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g31","index":114,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"g38","index":30,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":29,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g31","index":116,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":115,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"glm","index":82,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g31","index":118,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"B","provider":"Google","http":200}
+{"route":"g31","index":117,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"A","provider":"Google","http":200}
+{"route":"g31","index":119,"served":"google/gemini-3.1-flash-lite","finish":"stop","answer":"X","provider":"Google","http":200}
+{"route":"glm","index":84,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g38","index":31,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":32,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"glm","index":85,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":81,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":86,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":89,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g38","index":33,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"glm","index":88,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g38","index":34,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":25,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":35,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":36,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":38,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":37,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":39,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":91,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":90,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g38","index":40,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":41,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":42,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"glm","index":87,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":93,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":92,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g38","index":43,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":94,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g38","index":44,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":45,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":96,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":97,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g38","index":47,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":46,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":98,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":99,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":95,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":101,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":100,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":103,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g38","index":49,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":50,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"glm","index":104,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":102,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g38","index":52,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"glm","index":107,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":105,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":106,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":108,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g38","index":51,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":48,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"glm","index":109,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":111,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":112,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"glm","index":110,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g38","index":53,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":113,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":114,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g38","index":54,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"glm","index":115,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"g38","index":55,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"glm","index":116,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"glm","index":117,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"A","provider":"Fireworks","http":200}
+{"route":"g38","index":56,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":57,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"glm","index":119,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"X","provider":"Fireworks","http":200}
+{"route":"glm","index":118,"served":"z-ai/glm-5.3-flash","finish":"stop","answer":"B","provider":"Fireworks","http":200}
+{"route":"g38","index":59,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":60,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":58,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":62,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":61,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":63,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":64,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":65,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":66,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":68,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":67,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":69,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":71,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":70,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":72,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":74,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":75,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":73,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":76,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":78,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":77,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":80,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":81,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":79,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":82,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":83,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":84,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":85,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":86,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":87,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":88,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":89,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":90,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":92,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":91,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":93,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":94,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":95,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":97,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":96,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":98,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":100,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":99,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":101,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":103,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":102,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":104,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":105,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":106,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":107,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":108,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":109,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":111,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":112,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":110,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":114,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":115,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":113,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"route":"g38","index":116,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":118,"served":"google/gemini-3.8-flash","finish":"stop","answer":"B","provider":"Google AI Studio","http":200}
+{"route":"g38","index":117,"served":"google/gemini-3.8-flash","finish":"stop","answer":"A","provider":"Google AI Studio","http":200}
+{"route":"g38","index":119,"served":"google/gemini-3.8-flash","finish":"stop","answer":"X","provider":"Google AI Studio","http":200}
+{"finished":true,"stopped":[]}
